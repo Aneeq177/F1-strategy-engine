@@ -7,6 +7,8 @@ import matplotlib.pyplot as plt
 import warnings
 warnings.filterwarnings('ignore')
 
+import os
+os.makedirs('cache', exist_ok=True)
 fastf1.Cache.enable_cache('cache')
 
 # ── Page config ────────────────────────────────────────────────────────────
