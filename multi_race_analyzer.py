@@ -13,13 +13,25 @@ fastf1.Cache.enable_cache('cache')
 # The most controversial Ferrari strategy calls — 2022 to 2024
 # These are the races F1 fans and analysts already argue about
 FERRARI_FAILURES = [
-    # (year, race_name, session, description)
-    (2022, 'French Grand Prix', 'R', 'LEC leading, VSC call cost him win'),
-    (2022, 'British Grand Prix', 'R', 'Strategy split cost positions'),
-    (2022, 'Hungarian Grand Prix', 'R', 'LEC pitted unnecessarily from lead'),
-    (2023, 'Italian Grand Prix', 'R', 'SAI/LEC double stack — our proven case'),
-    (2023, 'Singapore Grand Prix', 'R', 'Tyre call under pressure'),
-    (2024, 'Monaco Grand Prix', 'R', 'Pit timing controversy'),
+    # 2022 season — Ferrari's most painful year
+    (2022, 'Bahrain Grand Prix', 'R',       'LEC DNF — reliability but strategy also questioned'),
+    (2022, 'Spanish Grand Prix', 'R',       'LEC leading, VSC cost him the win'),
+    (2022, 'French Grand Prix', 'R',        'LEC crashed while leading — strategy pressure'),
+    (2022, 'British Grand Prix', 'R',       'Track position giveaway'),
+    (2022, 'Hungarian Grand Prix', 'R',     'LEC pitted from lead — biggest single failure'),
+    (2022, 'Italian Grand Prix', 'R',       'Home race strategy questions'),
+    (2022, 'Japanese Grand Prix', 'R',      'Title conceded — points gap analysis'),
+    
+    # 2023 season
+    (2023, 'Bahrain Grand Prix', 'R',       'Season opener strategy'),
+    (2023, 'Italian Grand Prix', 'R',       'SAI/LEC double stack — proven case'),
+    (2023, 'Singapore Grand Prix', 'R',     'Tyre call under pressure'),
+    (2023, 'Abu Dhabi Grand Prix', 'R',     'Season finale'),
+    
+    # 2024 season  
+    (2024, 'Monaco Grand Prix', 'R',        'Pit timing controversy'),
+    (2024, 'British Grand Prix', 'R',       'Strategy calls with new car'),
+    (2024, 'Italian Grand Prix', 'R',       'Home race — Monza again'),
 ]
 
 results = []
